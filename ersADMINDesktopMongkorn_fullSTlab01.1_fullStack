@@ -1,0 +1,15 @@
+[1mdiff --git a/main.js b/main.js[m
+[1mindex 7cf22df..f82b41f 100644[m
+[1m--- a/main.js[m
+[1m+++ b/main.js[m
+[36m@@ -7,3 +7,10 @@[m [mdocument.querySelector('#summary').textContent = `มีอุปกรณ์ ${[m
+ [m
+ // CP5: ให้ AI เขียนโค้ดต่อจากบรรทัดนี้[m
+ // แสดงอุปกรณ์แต่ละชิ้นใน <ul id="equipment-list"> พร้อมคำว่า "ว่าง" หรือ "ถูกยืม"[m
+[32m+[m[32mconst equipmentList = document.querySelector('#equipment-list')[m
+[32m+[m
+[32m+[m[32mitems.forEach((item) => {[m
+[32m+[m[32m  const listItem = document.createElement('li')[m
+[32m+[m[32m  listItem.textContent = `${item.name} - ${item.available ? 'ว่าง' : 'ถูกยืม'}`[m
+[32m+[m[32m  equipmentList.append(listItem)[m
+[32m+[m[32m})[m
